@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ddg-openclaw-router"
+version = "0.1.0"
+description = "Make DDG the default AI provider in Pi / OpenClaw — writes the provider config + sets it default (via the x402-paying ddg-router)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "0xcircuitbreaker", email = "0xcircuitbreaker@protonmail.com" }]
+keywords = ["x402", "ai-agents", "openclaw", "pi", "router", "base", "usdc"]
+dependencies = []
+
+[project.scripts]
+ddg-openclaw-router = "ddg_openclaw_router.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ddg_openclaw_router"]
